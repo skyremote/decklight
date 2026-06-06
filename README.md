@@ -35,7 +35,7 @@ Optional (for AI imagery):
 
 ```bash
 # Clone directly into your Claude Code skills folder
-git clone https://github.com/navaigate/decklight ~/.claude/skills/decklight
+git clone https://github.com/skyremote/decklight ~/.claude/skills/decklight
 
 # Install the one dependency (pptxgenjs)
 cd ~/.claude/skills/decklight && npm install
