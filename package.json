@@ -1,0 +1,13 @@
+{
+  "name": "decklight",
+  "version": "1.0.0",
+  "description": "One-spec deck builder: animated reveal.js HTML + PPTX from a single content spec",
+  "main": "engine/render.js",
+  "scripts": {
+    "example": "node engine/render.js deck.example.js"
+  },
+  "type": "commonjs",
+  "dependencies": {
+    "pptxgenjs": "^4.0.1"
+  }
+}

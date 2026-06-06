@@ -1,0 +1,8 @@
+{
+  "brand": "Acme Corp",
+  "accent": "1B9DC4",
+  "accentD": "1588A9",
+  "outputDir": "~/Decks",
+  "nanoBanana": false,
+  "useCodex": false
+}
